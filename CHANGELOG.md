@@ -1,0 +1,20 @@
+# Changelog
+
+All notable changes follow [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
+and [Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+### Added
+
+- Core interfaces: `ApplicationInterface`, `ContainerInterface` (PSR-11),
+  `ServiceProviderInterface`, `ListenerRegistryInterface`, `RouterInterface`,
+  `RouteInterface`, `RouteMatchInterface`, `DataStoreInterface`, `IO\StreamInterface`.
+- Autowiring container with `#[Singleton]` and `#[Inject]` attributes,
+  cycle detection and `call()` for controllers and closures.
+- PSR-14 event dispatcher with priorities and stoppable events.
+- PSR-15 middleware pipeline with lazily resolved middleware.
+- Router with constraints, groups, named routes, URL generation, 404/405 handling.
+- `Application` bootstrap with service providers and lifecycle events.
+- `InMemoryDataStore` reference implementation.
+- CI (PHP 8.2–8.4): code style, PHPStan level 9, Psalm level 1, PHPUnit.

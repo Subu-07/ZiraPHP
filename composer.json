@@ -1,0 +1,71 @@
+{
+    "name": "ziraphp/framework",
+    "description": "ZiraPHP: a minimal, PSR-first PHP framework core.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["framework", "psr-7", "psr-11", "psr-14", "psr-15", "router", "container"],
+    "authors": [
+        {
+            "name": "Subhash",
+            "email": "121312086+Subu-07@users.noreply.github.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.2",
+        "nyholm/psr7": "^1.8",
+        "nyholm/psr7-server": "^1.1",
+        "psr/container": "^2.0",
+        "psr/event-dispatcher": "^1.0",
+        "psr/http-factory": "^1.0",
+        "psr/http-message": "^2.0",
+        "psr/http-server-handler": "^1.0",
+        "psr/http-server-middleware": "^1.0"
+    },
+    "require-dev": {
+        "friendsofphp/php-cs-fixer": "^3.64",
+        "phpstan/phpstan": "^2.0",
+        "phpstan/phpstan-phpunit": "^2.0",
+        "phpunit/phpunit": "^11.5",
+        "squizlabs/php_codesniffer": "^3.10",
+        "vimeo/psalm": "^6.0"
+    },
+    "provide": {
+        "psr/container-implementation": "2.0",
+        "psr/event-dispatcher-implementation": "1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "ZiraPHP\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "ZiraPHP\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "test:coverage": "phpunit --coverage-text",
+        "stan": "phpstan analyse --memory-limit=1G --no-progress",
+        "psalm": "psalm --no-progress",
+        "cs": [
+            "php-cs-fixer fix --dry-run --diff",
+            "phpcs"
+        ],
+        "cs:fix": [
+            "php-cs-fixer fix",
+            "phpcbf"
+        ],
+        "check": [
+            "@cs",
+            "@stan",
+            "@psalm",
+            "@test"
+        ]
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
