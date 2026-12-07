@@ -5,6 +5,11 @@ and [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-07
+
+No code changes. Republishes the 0.1.0 code after the commit history was
+rewritten, so Packagist and Composer get the current commit.
+
 ## [0.1.0] - 2026-12-03
 
 First public release of the Phase 1 core.
@@ -23,5 +28,6 @@ First public release of the Phase 1 core.
 - `InMemoryDataStore` reference implementation.
 - CI (PHP 8.2–8.4): code style, PHPStan level 9, Psalm level 1, PHPUnit.
 
-[Unreleased]: https://github.com/Subu-07/ZiraPHP/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/Subu-07/ZiraPHP/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/Subu-07/ZiraPHP/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/Subu-07/ZiraPHP/releases/tag/v0.1.0
